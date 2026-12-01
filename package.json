@@ -27,8 +27,8 @@
     "audit": "pnpm audit --audit-level high"
   },
   "devDependencies": {
-    "@mdit/plugin-figure": "~1.1.1",
-    "playwright": "^1.63.0",
-    "vitepress": "^2.0.0-alpha.20"
+    "@mdit/plugin-figure": "~1.3.0",
+    "playwright": "^1.65.1",
+    "vitepress": "^2.0.0-alpha.21"
   }
 }
