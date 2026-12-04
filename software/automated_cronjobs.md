@@ -62,7 +62,7 @@ lang: en-US
 ## Missing Sync Behavior
 
 + **Execution schedule:** daily at 7:00 am
-+ **Location in u19proc2:** /home/u19prod/Datajoint_projs/U19-pipeline_python/u19_pipeline/alert_system/automatic_job/call_populate_missing_syncbehavior.sh
++ **Location in u19proc2:** /home/u19prod/Datajoint_projs/U19-pipeline_python/u19_pipeline/automatic_job/call_populate_missing_syncbehavior.sh
 + **Overview:** Calls the <a href='https://github.com/BrainCOGS/U19-pipeline-python/blob/master/u19_pipeline/automatic_job/populate_missing_syncbehavior_ephys.py'>populate_missing_syncbehavior_ephys.py script</a>. Populates the **ephys_pipeline.BehaviorSync** table. Since BehaviorSync requires the session's behavior data to already be in the DB (ingested <a href='/software/automated_cronjobs.html#behavior-manipulation-optogenetics-pupillometry-tables-ingestion-matlab-cronjob'>here</a> at 4 a.m.), this table is populated here rather than in the ephys pipeline.
 + **Log files:** /home/u19prod/log/missing_syncbehavior_logs/msbhl_$(datetime execution)
 
